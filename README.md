@@ -15,13 +15,5 @@
 Ctrl+T новая вкладка, Ctrl+W закрыть, Ctrl+Tab, Ctrl+PgUp/PgDn и Ctrl+1…9 переключение вкладок, Ctrl+L адресная строка, Ctrl+D закладка,
 Ctrl+H история, Ctrl+J загрузки, Ctrl+B показать или скрыть панель вкладок, F5 обновить, Alt+←/→ назад и вперёд.
 
-## Сборка
-Нужны .NET 8 SDK и Visual Studio 2022 (или `dotnet build`). Пакеты NuGet подтянутся сами.
-Для работы нужен компонент **Microsoft Edge WebView2 Runtime** (есть в Windows 11 и в большинстве Windows 10).
-
-```
-dotnet publish -c Release -r win-x64 --self-contained false
-```
-
 ## Данные
 Настройки и данные лежат в `%LocalAppData%\Nova`.
